@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agonia & Fé</title>
+
+  <style>
+    :root {
+      --dark: #0b0b0f;
+      --dark-soft: #121218;
+      --light: #eaeaea;
+      --gray: #9a9a9a;
+      --faith: #d4b56a;
+      --agony: #8b2f2f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Georgia', serif;
+    }
+
+  body {
+  background-image: 
+    linear-gradient(
+      rgba(11,11,15,0.85),
+      rgba(18,18,24,0.85)
+    ),
+    url("https://i.pinimg.com/originals/d0/01/9a/d0019a20f3e76b699aedca18b0f0dec5.gif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: var(--light);
+  line-height: 1.6;
+}
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: var(--gray);
+      max-width: 700px;
+    }
+
+    section {
+      padding: 5rem 10%;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 4rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .faith h2 {
+      color: var(--faith);
+    }
+
+    .agony h2 {
+      color: var(--agony);
+    }
+
+    .quote {
+      font-style: italic;
+      color: var(--gray);
+      margin: 1.5rem 0;
+    }
+
+    ul {
+      margin-top: 1rem;
+      padding-left: 1.2rem;
+    }
+
+    ul li {
+      margin-bottom: 0.6rem;
+    }
+
+    .mechanics {
+      background: rgba(255,255,255,0.02);
+      border-left: 4px solid var(--gray);
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem;
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    footer span {
+      color: var(--light);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>AGÔNIA & FÉ</h1>
+      <p>
+        Dois estados da alma.  
+        Um empurra você para agir.  
+        O outro permite escolher.
+      </p>
+    </div>
+  </header>
+
+  <!-- FE -->
+  <section class="faith">
+    <h2>FÉ</h2>
+    <p>
+      A Fé não é um grito nem um brilho ofuscante.  
+      Ela é uma brasa discreta — pequena, constante, indestrutível.
+    </p>
+
+    <p class="quote">
+      “A Fé não nega a dor.  
+      Ela caminha com ela.”
+    </p>
+
+    <h3>O que é Fé?</h3>
+    <ul>
+      <li>Confiança que persiste mesmo no caos.</li>
+      <li>O fio que impede o coração de se despedaçar.</li>
+      <li>A escolha consciente de não se tornar a Besta.</li>
+    </ul>
+
+    <h3>Como se ganha Fé?</h3>
+    <ul>
+      <li>Atos de bondade sem recompensa.</li>
+      <li>Resistir à crueldade quando seria mais fácil ceder.</li>
+      <li>Reencontrar seu Pilar.</li>
+      <li>Escolher compaixão em meio à escuridão.</li>
+    </ul>
+
+    <div class="mechanics">
+      <h3>Uso em Jogo</h3>
+      <ul>
+        <li>Remover um sucesso bestial.</li>
+        <li>Transformar falha crítica em falha comum.</li>
+        <li>Agir contra a Besta sem risco de descontrole.</li>
+        <li>Resistir à corrupção sobrenatural.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- AGONIA -->
+  <section class="agony">
+    <h2>AGÔNIA</h2>
+    <p>
+      Agonia não grita sempre.  
+      Às vezes, ela sussurra com voz de certeza.
+    </p>
+
+    <p class="quote">
+      “É o alívio frio de virar o rosto para quem precisa.”
+    </p>
+
+    <h3>O que é Agonia?</h3>
+    <ul>
+      <li>Desesperança que corrói a Fé.</li>
+      <li>O vazio que cresce quando a empatia morre.</li>
+      <li>O fogo lento que consome decisões.</li>
+    </ul>
+
+    <h3>Como se ganha Agonia?</h3>
+    <ul>
+      <li>Atos de crueldade ou egoísmo.</li>
+      <li>Abandonar seu Pilar.</li>
+      <li>Escolher orgulho em vez de compaixão.</li>
+      <li>Permitir que a Besta decida por você.</li>
+    </ul>
+
+    <div class="mechanics">
+      <h3>Uso em Jogo</h3>
+      <ul>
+        <li>Garantir sucesso automático.</li>
+        <li>Turbinar atributos temporariamente.</li>
+        <li><strong>Risco:</strong> falhas ou sucessos bestiais.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      <span>Agonia</span> empurra você para agir.  
+      <span>Fé</span> permite escolher como agir.
+    </p>
+    <p>
+      Você não se torna mais forte.  
+      Você se torna inteiro.
+    </p>
+  </footer>
+
+</body>
+</html>
